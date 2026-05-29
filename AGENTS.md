@@ -108,3 +108,9 @@ For future changes, use the most relevant verification available:
 - Before implementing changes, inspect the actual project files because the repository may diverge from the expected structure above.
 - Prefer project-local patterns once real code exists.
 - Ask the user before making large architecture changes, introducing new dependencies, or changing platform/build behavior.
+
+## Language and Text Policy
+
+- This project is a Chinese WeChat Mini Game.
+- All player-facing text must be written in Simplified Chinese, including HUD labels, buttons, skill names, skill descriptions, prompts, result panels, and player-visible logs.
+- Source files that contain Chinese text must be saved as UTF-8 to avoid garbled UI text in Cocos Creator.
